@@ -11,8 +11,13 @@ st.set_page_config(
 )
 
 # ---------------- LOAD MODEL ----------------
+import os
+
 @st.cache_resource
 def load_models():
+    if not os.path.exists("model.pkl"):
+        import model
+        model.train_model()
     with open("model.pkl", "rb") as f:
         return pickle.load(f)
 

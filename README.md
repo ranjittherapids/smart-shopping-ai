@@ -50,3 +50,11 @@ streamlit run app.py
 ## Dependencies
 
 streamlit, pandas, numpy, scikit-learn (Python ≥ 3.9).
+
+## Deploy (free, public URL)
+
+1. Push this folder to a public GitHub repo.
+2. Go to https://share.streamlit.io → New app → select repo, branch `main`, main file `app.py`.
+3. Deploy. Streamlit Cloud installs from `requirements.txt`.
+
+Ensure `model.pkl` and `shopping_data.csv` are committed so the app runs without training.
